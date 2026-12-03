@@ -1,21 +1,25 @@
 # YouTube Music IPS Mods
 
-Source code for the iOS player used with [Interactive Playlist System](https://github.com/Terrorhawk/InteractivePlaylistSystem). IPS lets an event server control playback on a paired iPhone or iPad.
+Source for **YT Music IPS**, the iPhone/iPad player addon for [Interactive Playlist System](https://github.com/Terrorhawk/InteractivePlaylistSystem).
 
-- Pair with an IPS server using a QR code or manual settings.
-- Handle play, pause and next, with crossfade and fallback playback.
-- Keep track information and controls in sync with the active player, including on the lock screen.
-- Suppress selected promotional dialogs in IPS mode.
+**Addon V0.6.0** supports YouTube Music **8.21.3** and **9.43.2** from one maintained source tree, with explicit version adapters.
 
-This snapshot corresponds to **IPS V0.5.2**, targeting YouTube Music **8.21.3** and **9.43.2**. The hooks use version-specific app internals; other versions are untested.
+- Pair with an IPS event using a QR code or HTTPS server settings.
+- Remote and local playback controls, two-player crossfade or separate fade-in/out, and fallback playback.
+- Active-track metadata, artwork, native player controls and lockscreen integration.
+- Audio-only and quality preferences, optional SponsorBlock, existing loudness normalization and selected promotional-dialog suppression.
+- English, Dutch, German and French system-language selection, with English fallback for unavailable translations.
 
-## Source layout
+`src/` contains the addon; `vendor/` contains attributed upstream code. Build and packaging tools live in `tools/`. The default local build cache/output stays outside this source repository, in the adjacent `ipad-player-prototype/` directory.
 
-- `native/RemoteV6.x`: Logos entry point for 8.21.3.
-- `native/Remote943.x`: Logos entry point for 9.43.2.
-- `native/*.h`: shared playback, settings and presentation logic.
-- `upstream/`: playback tweaks from [YTMusicUltimate](https://github.com/dayanch96/YTMusicUltimate/tree/e5530b1a1323d6ae48dd4fe0f1f2b932d59962ba), including the adapted ad hooks for 9.43.2.
+```powershell
+python tools/build.py --target all
+python -m unittest discover -s tests -v
+python tools/validate.py --version 0.6.0
+```
 
-Build the matching entry point and playback tweaks with Logos and an iOS Objective-C toolchain. The original builds used the Logos internal backend, ARC and an arm64 iOS target. Use `RemoveAds.x` for 8.21.3 or `RemoveAds943.x` for 9.43.2, plus `BackgroundPlayback.x` and `DisableAutoPlay.x`. The target links UIKit, Foundation, Security, AVFoundation, AudioToolbox and MediaPlayer. In the running mod, open **IPS Player** to enter your own HTTPS server address and pair the device.
+See [build instructions](docs/BUILD.md), [architecture](docs/ARCHITECTURE.md), [device test checklist](docs/TESTING.md) and [changes](docs/CHANGELOG.md). Tool paths and output locations are configurable. IPA packaging needs your own compatible decrypted base app.
 
-This repository contains source only. It does not include IPAs, the YouTube Music app, signing material, or the IPS server. Derived YTMusicUltimate code retains its GPL-3.0 license; see [LICENSE](LICENSE).
+Both targets compile locally; automated checks do **not** establish uninterrupted audio, login or native UI behavior on a physical device. See [known limitations](docs/KNOWN-ISSUES.md).
+
+This repository contains **no IPAs, YouTube Music app, signing credentials or server implementation**. Derived YTMusicUltimate code retains GPL-3.0 attribution; see [LICENSE](LICENSE) and [dependency provenance](docs/DEPENDENCIES.md).

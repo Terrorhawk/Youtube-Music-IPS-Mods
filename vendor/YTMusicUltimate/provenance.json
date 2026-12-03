@@ -1,0 +1,51 @@
+{
+  "upstream_commit": "e5530b1a1323d6ae48dd4fe0f1f2b932d59962ba",
+  "logos_commit": "365a4e7028234e90bc2cbc724e5c87607130d3b3",
+  "downloads": [
+    {
+      "url": "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/e5530b1a1323d6ae48dd4fe0f1f2b932d59962ba/Source/Sideloading.x",
+      "file": "native-login-upstream\\Source\\Sideloading.x",
+      "sha256": "315c44211e0772f7db4c1fca6c94b4900ede3589f4c03cdcc53800028006d0db"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/e5530b1a1323d6ae48dd4fe0f1f2b932d59962ba/Source/Headers/Localization.h",
+      "file": "native-login-upstream\\Source\\Headers\\Localization.h",
+      "sha256": "6078277a711383e834f4e1fa629503cd8f85d4e3d11b8a748b22c8f4b62b1743"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/e5530b1a1323d6ae48dd4fe0f1f2b932d59962ba/Source/Headers/YTAlertView.h",
+      "file": "native-login-upstream\\Source\\Headers\\YTAlertView.h",
+      "sha256": "886d2411e04145b69344f3511fd466d6e3dfce19e4bad537c19f885f6b6654d8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/e5530b1a1323d6ae48dd4fe0f1f2b932d59962ba/Source/Headers/ABCSwitch.h",
+      "file": "native-login-upstream\\Source\\Headers\\ABCSwitch.h",
+      "sha256": "128cd7a6610592cbb02ec7e6513081626899fa783ffccd6fa33207cb7ecfb521"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/e5530b1a1323d6ae48dd4fe0f1f2b932d59962ba/Source/Utils/NSBundle+YTMU.h",
+      "file": "native-login-upstream\\Source\\Utils\\NSBundle+YTMU.h",
+      "sha256": "43c518ee2fadd80d41d6b5bbb6fb032c74a6d8ddff9749e528197a063c942548"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/e5530b1a1323d6ae48dd4fe0f1f2b932d59962ba/Source/Utils/NSBundle+YTMU.m",
+      "file": "native-login-upstream\\Source\\Utils\\NSBundle+YTMU.m",
+      "sha256": "122dd2436acd84dd216b3a9bf2663a438d72d29d834c4c0f6e1fa406ce50d2c9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/e5530b1a1323d6ae48dd4fe0f1f2b932d59962ba/LICENSE",
+      "file": "native-login-upstream\\LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "url": "https://codeload.github.com/theos/logos/zip/365a4e7028234e90bc2cbc724e5c87607130d3b3",
+      "file": ".build-tools\\full-sideload\\logos.zip",
+      "sha256": "9b5a132757584c1b3353624c3829e1fa86ede9dba2c6bcaca49426fde9347b14"
+    },
+    {
+      "url": "https://github.com/theos/sdks/releases/download/master-146e41f/iPhoneOS16.5.sdk.tar.xz",
+      "file": ".build-tools\\full-sideload\\iPhoneOS16.5.sdk.tar.xz",
+      "sha256": "5e0fd3f01266cce4ce012d4a99b38eb56578fca40d09edc81cd83dee958202fb"
+    }
+  ]
+}

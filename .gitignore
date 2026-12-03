@@ -11,3 +11,9 @@
 builds/
 .build-tools/
 .theos/
+__pycache__/
+*.py[cod]
+*.o
+*.log
+*.ipa.partial
+local-build.json

@@ -1,0 +1,20 @@
+{
+  "commit": "e5530b1a1323d6ae48dd4fe0f1f2b932d59962ba",
+  "files": [
+    {
+      "file": "Source/RemoveAds.x",
+      "url": "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/e5530b1a1323d6ae48dd4fe0f1f2b932d59962ba/Source/RemoveAds.x",
+      "sha256": "39f7b01d3724223ac2c7967737d64f3b8f70b8562531aeb1d7880998ea94d6b5"
+    },
+    {
+      "file": "Source/BackgroundPlayback.x",
+      "url": "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/e5530b1a1323d6ae48dd4fe0f1f2b932d59962ba/Source/BackgroundPlayback.x",
+      "sha256": "804fef378941b89f9accf5b8e527e499e1335cc134c5b48f0932cd66da6a2acc"
+    },
+    {
+      "file": "Source/DisableAutoPlay.x",
+      "url": "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/e5530b1a1323d6ae48dd4fe0f1f2b932d59962ba/Source/DisableAutoPlay.x",
+      "sha256": "1e2a6dcf6a1abf31fd666f3eccef51b12536ffd9c4697f8d164caa0266b114c1"
+    }
+  ]
+}

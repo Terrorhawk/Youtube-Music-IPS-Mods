@@ -1,0 +1,590 @@
+{
+  "ui.playback": {
+    "en": "Playback",
+    "nl": "Afspelen",
+    "de": "Wiedergabe",
+    "fr": "Lecture"
+  },
+  "ui.empty_default_event": {
+    "en": "Empty = default event",
+    "nl": "Leeg = standaardevent",
+    "de": "Leer = Standardevent",
+    "fr": "Vide = événement par défaut"
+  },
+  "ui.saved_leave_empty_to_keep": {
+    "en": "Saved - leave empty to keep",
+    "nl": "Opgeslagen - leeg laten om te behouden",
+    "de": "Gespeichert - zum Beibehalten leer lassen",
+    "fr": "Enregistré - laisser vide pour conserver"
+  },
+  "ui.pairing_token_from_administration": {
+    "en": "Pairing token from administration",
+    "nl": "Koppelsleutel uit het beheer",
+    "de": "Kopplungsschlüssel aus der Verwaltung",
+    "fr": "Jeton de connexion de l’administration"
+  },
+  "ui.device_name": {
+    "en": "Device name",
+    "nl": "Device naam (bijvoorbeeld Terrorhawk)",
+    "de": "Gerätename",
+    "fr": "Nom de l’appareil"
+  },
+  "ui.low": {
+    "en": "Low",
+    "nl": "Laag",
+    "de": "Niedrig",
+    "fr": "Faible"
+  },
+  "ui.normal": {
+    "en": "Normal",
+    "nl": "Normaal",
+    "de": "Normal",
+    "fr": "Normale"
+  },
+  "ui.high": {
+    "en": "High",
+    "nl": "Hoog",
+    "de": "Hoch",
+    "fr": "Élevée"
+  },
+  "ui.0_to_8_seconds": {
+    "en": "0 to 8 seconds",
+    "nl": "0 tot 8 seconden",
+    "de": "0 bis 8 Sekunden",
+    "fr": "0 à 8 secondes"
+  },
+  "ui.1_to_8_seconds": {
+    "en": "1 to 8 seconds",
+    "nl": "1 tot 8 seconden",
+    "de": "1 bis 8 Sekunden",
+    "fr": "1 à 8 secondes"
+  },
+  "ui.ips_mode_enabled": {
+    "en": "IPS mode enabled",
+    "nl": "IPS-modus actief",
+    "de": "IPS-Modus aktiv",
+    "fr": "Mode IPS activé"
+  },
+  "ui.keep_screen_awake": {
+    "en": "Keep screen awake",
+    "nl": "Scherm wakker houden",
+    "de": "Bildschirm eingeschaltet lassen",
+    "fr": "Garder l’écran allumé"
+  },
+  "ui.pairing_and_emergency_audio": {
+    "en": "Pairing and emergency audio",
+    "nl": "Koppeling en noodmuziek",
+    "de": "Kopplung und Notfallmusik",
+    "fr": "Connexion et audio de secours"
+  },
+  "ui.scan_pairing_qr": {
+    "en": "Scan pairing QR",
+    "nl": "Scan koppel-QR",
+    "de": "Kopplungs-QR scannen",
+    "fr": "Scanner le QR de connexion"
+  },
+  "ui.choose_local_emergency_audio": {
+    "en": "Choose local emergency audio",
+    "nl": "Kies lokaal noodnummer",
+    "de": "Lokale Notfallmusik wählen",
+    "fr": "Choisir l’audio de secours local"
+  },
+  "ui.crossfade_seconds_1_8": {
+    "en": "Crossfade seconds (1-8)",
+    "nl": "Crossfade seconden (1-8)",
+    "de": "Crossfade-Sekunden (1-8)",
+    "fr": "Secondes de fondu enchaîné (1-8)"
+  },
+  "ui.fade_in_seconds_0_8": {
+    "en": "Fade-in seconds (0-8)",
+    "nl": "Fade-in seconden (0-8)",
+    "de": "Einblendzeit (0-8)",
+    "fr": "Durée du fondu entrant (0-8)"
+  },
+  "ui.fade_out_seconds_0_8": {
+    "en": "Fade-out seconds (0-8)",
+    "nl": "Fade-out seconden (0-8)",
+    "de": "Ausblendzeit (0-8)",
+    "fr": "Durée du fondu sortant (0-8)"
+  },
+  "ui.choose_crossfade_or_fade_in_out_n_nplayback_status": {
+    "en": "Choose crossfade or fade-in/out.\n\nPlayback status: %@",
+    "nl": "Crossfade en fade-in/out zijn alternatieven.\n\nAfspeelstatus: %@",
+    "de": "Crossfade oder Ein-/Ausblenden wählen.\n\nWiedergabestatus: %@",
+    "fr": "Choisir fondu enchaîné ou entrée/sortie.\n\nÉtat de lecture : %@"
+  },
+  "ui.choose_crossfade_or_fade_in_out": {
+    "en": "Choose crossfade or fade-in/out.",
+    "nl": "Kies crossfade of fade-in/out.",
+    "de": "Crossfade oder Ein-/Ausblenden wählen.",
+    "fr": "Choisir fondu enchaîné ou entrée/sortie."
+  },
+  "ui.not_connected_yet": {
+    "en": "Not connected yet",
+    "nl": "Nog niet verbonden",
+    "de": "Noch nicht verbunden",
+    "fr": "Pas encore connecté"
+  },
+  "ui.connected": {
+    "en": "Connected",
+    "nl": "Verbonden",
+    "de": "Verbunden",
+    "fr": "Connecté"
+  },
+  "ui.server_unreachable": {
+    "en": "Server unreachable",
+    "nl": "Server niet bereikbaar",
+    "de": "Server nicht erreichbar",
+    "fr": "Serveur inaccessible"
+  },
+  "ui.server_reachable_another_device_is_active": {
+    "en": "Server reachable - another device is active",
+    "nl": "Server bereikbaar - ander device actief",
+    "de": "Server erreichbar - anderes Gerät aktiv",
+    "fr": "Serveur accessible - autre appareil actif"
+  },
+  "ui.camera_unavailable": {
+    "en": "Camera unavailable",
+    "nl": "Camera niet beschikbaar",
+    "de": "Kamera nicht verfügbar",
+    "fr": "Caméra indisponible"
+  },
+  "ui.allow_camera_access_in_settings": {
+    "en": "Allow camera access in Settings",
+    "nl": "Geef cameratoegang in Instellingen",
+    "de": "Kamerazugriff in den Einstellungen erlauben",
+    "fr": "Autoriser la caméra dans les réglages"
+  },
+  "ui.scan_the_qr_from_ips_administration": {
+    "en": "Scan the QR from IPS administration",
+    "nl": "Scan de QR uit IPS-beheer",
+    "de": "QR aus der IPS-Verwaltung scannen",
+    "fr": "Scanner le QR de l’administration IPS"
+  },
+  "ui.pair_with_this_system": {
+    "en": "Pair with this system?",
+    "nl": "Met dit systeem koppelen?",
+    "de": "Mit diesem System koppeln?",
+    "fr": "Connecter à ce système ?"
+  },
+  "ui.pairing_failed_generate_a_new_qr": {
+    "en": "Pairing failed. Generate a new QR.",
+    "nl": "Koppelen mislukt. Maak een nieuwe QR.",
+    "de": "Kopplung fehlgeschlagen. Neuen QR erstellen.",
+    "fr": "Échec de connexion. Générer un nouveau QR."
+  },
+  "ui.import_failed": {
+    "en": "Import failed",
+    "nl": "Import mislukt",
+    "de": "Import fehlgeschlagen",
+    "fr": "Échec de l’importation"
+  },
+  "ui.emergency_audio_saved": {
+    "en": "Emergency audio saved",
+    "nl": "Noodnummer opgeslagen",
+    "de": "Notfallmusik gespeichert",
+    "fr": "Audio de secours enregistré"
+  },
+  "ui.this_audio_file_cannot_be_played": {
+    "en": "This audio file cannot be played.",
+    "nl": "Dit audiobestand kan niet worden afgespeeld.",
+    "de": "Diese Audiodatei kann nicht abgespielt werden.",
+    "fr": "Ce fichier audio ne peut pas être lu."
+  },
+  "ui.choose_an_audio_file_smaller_than_100_mb": {
+    "en": "Choose an audio file smaller than 100 MB.",
+    "nl": "Kies een audiobestand kleiner dan 100 MB.",
+    "de": "Audiodatei unter 100 MB wählen.",
+    "fr": "Choisir un fichier audio de moins de 100 Mo."
+  },
+  "ui.check_settings": {
+    "en": "Check settings",
+    "nl": "Controleer instellingen",
+    "de": "Einstellungen prüfen",
+    "fr": "Vérifier les réglages"
+  },
+  "ui.the_pairing_token_could_not_be_saved": {
+    "en": "The pairing token could not be saved.",
+    "nl": "De koppelsleutel kon niet worden opgeslagen.",
+    "de": "Kopplungsschlüssel konnte nicht gespeichert werden.",
+    "fr": "Le jeton de connexion n’a pas pu être enregistré."
+  },
+  "ui.the_pairing_token_must_contain_24_to_256_characters": {
+    "en": "The pairing token must contain 24 to 256 characters.",
+    "nl": "De koppelsleutel moet 24 tot 256 tekens bevatten.",
+    "de": "Der Kopplungsschlüssel muss 24 bis 256 Zeichen enthalten.",
+    "fr": "Le jeton doit contenir 24 à 256 caractères."
+  },
+  "ui.enter_the_pairing_token_for_this_server_and_event": {
+    "en": "Enter the pairing token for this server and event.",
+    "nl": "Vul de koppelsleutel voor deze server en dit event in.",
+    "de": "Kopplungsschlüssel für Server und Event eingeben.",
+    "fr": "Saisir le jeton pour ce serveur et cet événement."
+  },
+  "ui.use_an_https_server_url_without_credentials_query_or_fragment": {
+    "en": "Use an HTTPS server URL without credentials, query or fragment.",
+    "nl": "Gebruik een HTTPS-server-URL zonder gebruikersgegevens, query of fragment.",
+    "de": "HTTPS-Server-URL ohne Zugangsdaten, Abfrage oder Fragment verwenden.",
+    "fr": "Utiliser une URL HTTPS sans identifiants, requête ni fragment."
+  },
+  "ui.event_id_up_to_64_letters_digits_hyphens_or_underscores": {
+    "en": "Event ID: up to 64 letters, digits, hyphens or underscores.",
+    "nl": "Event-ID: maximaal 64 letters, cijfers, streepjes of underscores.",
+    "de": "Event-ID: maximal 64 Buchstaben, Ziffern, Bindestriche oder Unterstriche.",
+    "fr": "ID d’événement : 64 lettres, chiffres, tirets ou traits de soulignement maximum."
+  },
+  "ui.playing": {
+    "en": "Playing",
+    "nl": "Speelt",
+    "de": "Wiedergabe",
+    "fr": "En lecture"
+  },
+  "ui.paused": {
+    "en": "Paused",
+    "nl": "Gepauzeerd",
+    "de": "Pausiert",
+    "fr": "En pause"
+  },
+  "ui.pause_ips": {
+    "en": "Pause IPS",
+    "nl": "Pauzeer IPS",
+    "de": "IPS pausieren",
+    "fr": "Mettre IPS en pause"
+  },
+  "ui.resume_ips": {
+    "en": "Resume IPS",
+    "nl": "Hervat IPS",
+    "de": "IPS fortsetzen",
+    "fr": "Reprendre IPS"
+  },
+  "ui.inactive": {
+    "en": "inactive",
+    "nl": "niet actief",
+    "de": "inaktiv",
+    "fr": "inactif"
+  },
+  "ui.none_yet": {
+    "en": "none yet",
+    "nl": "nog geen",
+    "de": "noch keine",
+    "fr": "aucun"
+  },
+  "ui.yes": {
+    "en": "yes",
+    "nl": "ja",
+    "de": "ja",
+    "fr": "oui"
+  },
+  "ui.no": {
+    "en": "no",
+    "nl": "nee",
+    "de": "nein",
+    "fr": "non"
+  },
+  "ui.on": {
+    "en": "on",
+    "nl": "aan",
+    "de": "ein",
+    "fr": "activé"
+  },
+  "ui.off": {
+    "en": "off",
+    "nl": "uit",
+    "de": "aus",
+    "fr": "désactivé"
+  },
+  "ui.ips_connected_open_connection_details": {
+    "en": "IPS connected. Open connection details",
+    "nl": "IPS Connected. Open verbindingsinformatie",
+    "de": "IPS verbunden. Verbindungsdetails öffnen",
+    "fr": "IPS connecté. Ouvrir les détails de connexion"
+  },
+  "ui.ips_disconnected_open_connection_details": {
+    "en": "IPS disconnected. Open connection details",
+    "nl": "IPS Disconnected. Open verbindingsinformatie",
+    "de": "IPS getrennt. Verbindungsdetails öffnen",
+    "fr": "IPS déconnecté. Ouvrir les détails de connexion"
+  },
+  "ui.ips_standby_another_device_is_active": {
+    "en": "IPS standby. Another device is active",
+    "nl": "IPS Standby. Server bereikbaar, ander device actief",
+    "de": "IPS Standby. Anderes Gerät aktiv",
+    "fr": "IPS en veille. Autre appareil actif"
+  },
+  "ui.remote_connection": {
+    "en": "Remote connection",
+    "nl": "Remoteverbinding",
+    "de": "Fernverbindung",
+    "fr": "Connexion distante"
+  },
+  "ui.ad_filter": {
+    "en": "Ad filter",
+    "nl": "Reclamefilter",
+    "de": "Werbefilter",
+    "fr": "Filtre publicitaire"
+  },
+  "ui.background_audio": {
+    "en": "Background audio",
+    "nl": "Achtergrondaudio",
+    "de": "Hintergrundaudio",
+    "fr": "Audio en arrière-plan"
+  },
+  "ui.loudness_normalization": {
+    "en": "Loudness normalization",
+    "nl": "Luidheidsnormalisatie",
+    "de": "Lautstärkenormalisierung",
+    "fr": "Normalisation du volume"
+  },
+  "ui.minimum_audio_quality": {
+    "en": "Minimum audio quality",
+    "nl": "Min. audiokwaliteit",
+    "de": "Minimale Audioqualität",
+    "fr": "Qualité audio minimale"
+  },
+  "ui.cancel": {
+    "en": "Cancel",
+    "nl": "Annuleren",
+    "de": "Abbrechen",
+    "fr": "Annuler"
+  },
+  "ui.pair": {
+    "en": "Pair",
+    "nl": "Koppelen",
+    "de": "Koppeln",
+    "fr": "Connecter"
+  },
+  "ui.active": {
+    "en": "active",
+    "nl": "actief",
+    "de": "aktiv",
+    "fr": "actif"
+  },
+  "ui.unknown": {
+    "en": "unknown",
+    "nl": "onbekend",
+    "de": "unbekannt",
+    "fr": "inconnu"
+  },
+  "ui.no_transition_yet": {
+    "en": "No transition yet.",
+    "nl": "Nog geen overgang uitgevoerd.",
+    "de": "Noch kein Übergang.",
+    "fr": "Aucune transition effectuée."
+  },
+  "ui.normal_load_received": {
+    "en": "Normal load received.",
+    "nl": "Gewone laadopdracht ontvangen.",
+    "de": "Normaler Ladebefehl empfangen.",
+    "fr": "Chargement normal reçu."
+  },
+  "ui.controls_are_waiting_for_the_server": {
+    "en": "Controls are waiting for the server.",
+    "nl": "Bediening wacht op verbinding met de server.",
+    "de": "Bedienung wartet auf den Server.",
+    "fr": "Les commandes attendent le serveur."
+  },
+  "ui.server_response_ld": {
+    "en": "Server response %ld",
+    "nl": "Servermelding %ld",
+    "de": "Serverantwort %ld",
+    "fr": "Réponse du serveur %ld"
+  },
+  "ui.crossfade": {
+    "en": "Crossfade",
+    "nl": "Crossfade",
+    "de": "Crossfade",
+    "fr": "Fondu enchaîné"
+  },
+  "ui.fade_in_fade_out": {
+    "en": "Fade-in / fade-out",
+    "nl": "Fade-in / fade-out",
+    "de": "Einblenden / Ausblenden",
+    "fr": "Fondu entrant / sortant"
+  },
+  "ui.sponsorblock_optional": {
+    "en": "SponsorBlock (optional)",
+    "nl": "SponsorBlock (optioneel)",
+    "de": "SponsorBlock (optional)",
+    "fr": "SponsorBlock (facultatif)"
+  },
+  "ui.control_rejected_ld_check_the_server_version": {
+    "en": "Control rejected (%ld); check the server version.",
+    "nl": "Bediening geweigerd (%ld); controleer de serverversie.",
+    "de": null,
+    "fr": null
+  },
+  "ui.transition_complete_visible_player_not_found_yet": {
+    "en": "Transition complete; visible player not found yet.",
+    "nl": "Overgang klaar; zichtbare player nog niet gevonden.",
+    "de": null,
+    "fr": null
+  },
+  "ui.transition_complete_ui_binding_unavailable": {
+    "en": "Transition complete; UI binding unavailable.",
+    "nl": "Overgang klaar; UI-koppeling niet beschikbaar.",
+    "de": null,
+    "fr": null
+  },
+  "ui.audio_remains_active_ui_binding": {
+    "en": "Audio remains active; UI binding: ",
+    "nl": "Audio blijft actief; UI-koppeling: ",
+    "de": null,
+    "fr": null
+  },
+  "ui.title_update_skipped": {
+    "en": "Title update skipped: ",
+    "nl": "Titelweergave overgeslagen: ",
+    "de": null,
+    "fr": null
+  },
+  "ui.native_title_unavailable_ips_metadata_remains_active": {
+    "en": "Native title unavailable; IPS metadata remains active.",
+    "nl": "Native titelweergave niet beschikbaar; IPS-metadata blijft actief.",
+    "de": null,
+    "fr": null
+  },
+  "ui.presentation_recovery": {
+    "en": "Presentation recovery: ",
+    "nl": "Weergaveherstel: ",
+    "de": null,
+    "fr": null
+  },
+  "ui.local_playback_not_confirmed": {
+    "en": "Local playback not confirmed",
+    "nl": "Geen bevestigde lokale playback",
+    "de": null,
+    "fr": null
+  },
+  "ui.no_usable_crossfade_gain_4f": {
+    "en": "No usable crossfade gain: %.4f",
+    "nl": "Geen bruikbaar volume voor directe crossfade: %.4f",
+    "de": null,
+    "fr": null
+  },
+  "ui.direct_crossfade_not_ready": {
+    "en": "Direct crossfade not ready",
+    "nl": "Directe crossfade niet gereed",
+    "de": null,
+    "fr": null
+  },
+  "ui.direct_b_construction": {
+    "en": "Direct B construction: ",
+    "nl": "Direct B constructie: ",
+    "de": null,
+    "fr": null
+  },
+  "ui.direct_b_runtime": {
+    "en": "Direct B runtime: ",
+    "nl": "Direct B runtime: ",
+    "de": null,
+    "fr": null
+  },
+  "ui.direct_b_preparing_the_successor_silently_a_keeps_playing": {
+    "en": "Direct B: preparing the successor silently; A keeps playing.",
+    "nl": "Direct B: gekozen opvolger stil voorbereiden; A blijft ongewijzigd spelen.",
+    "de": null,
+    "fr": null
+  },
+  "ui.second_player_missing": {
+    "en": "Second player missing",
+    "nl": "Tweede player ontbreekt",
+    "de": null,
+    "fr": null
+  },
+  "ui.playback_load_unavailable": {
+    "en": "Playback load unavailable",
+    "nl": "Playback-load ontbreekt",
+    "de": null,
+    "fr": null
+  },
+  "ui.playback_configuration_unavailable": {
+    "en": "Playback configuration unavailable",
+    "nl": "Playbackconfig ontbreekt",
+    "de": null,
+    "fr": null
+  },
+  "ui.playback_factory_unavailable": {
+    "en": "Playback factory unavailable",
+    "nl": "Playbackfactory ontbreekt",
+    "de": null,
+    "fr": null
+  },
+  "ui.transition_factory_unavailable": {
+    "en": "Transition factory unavailable",
+    "nl": "Transitionfactory ontbreekt",
+    "de": null,
+    "fr": null
+  },
+  "ui.watch_endpoint_factory_unavailable": {
+    "en": "Watch endpoint factory unavailable",
+    "nl": "Watch-endpointfactory ontbreekt",
+    "de": null,
+    "fr": null
+  },
+  "ui.transition_does_not_contain_the_chosen_successor": {
+    "en": "Transition does not contain the chosen successor",
+    "nl": "Transition bevat niet de gekozen opvolger",
+    "de": null,
+    "fr": null
+  },
+  "ui.fade_in_out_0_to_8_sec_crossfade_1_to": {
+    "en": "Fade-in/out: 0 to 8 sec; crossfade: 1 to 8 sec.",
+    "nl": "Fade-in/out: 0 tot 8 sec; crossfade: 1 tot 8 sec.",
+    "de": null,
+    "fr": null
+  },
+  "ui.nlast_server_contact_nfailed_contacts_lu_nlocal_fallback_nlive_show": {
+    "en": "%@\nLast server contact: %@\nFailed contacts: %lu\nLocal fallback: %@\nLive show: %@",
+    "nl": "%@\nLaatste servercontact: %@\nMislukte contacten: %lu\nLokale fallback: %@\nLiveshow: %@",
+    "de": null,
+    "fr": null
+  },
+  "ui.qr_pairing_or_local_emergency_audio_n_nyt_music_ips": {
+    "en": "QR pairing or local emergency audio.\n\nYT Music IPS · %@\nYouTube Music %@",
+    "nl": "QR-koppeling of lokaal noodnummer.\n\nYT Music IPS · %@\nYouTube Music %@",
+    "de": null,
+    "fr": null
+  },
+  "ui.nlast_crossfade_error": {
+    "en": "%@\nLast crossfade error (%@): %@",
+    "nl": "%@\nLaatste crossfadefout (%@): %@",
+    "de": null,
+    "fr": null
+  },
+  "ui.direct_b_readiness_ips_enabled_factory_playback_lu_player": {
+    "en": "Direct B readiness: IPS %@; enabled %@; factory %@; playback %lu; player %@.",
+    "nl": "Gereedheid directe B: IPS %@; serverproef %@; factory %@; playback %lu; player %@.",
+    "de": null,
+    "fr": null
+  },
+  "ui.ips_ld_02ld_remaining": {
+    "en": "IPS - %@ - %ld:%02ld remaining",
+    "nl": "IPS · %@ · %ld:%02ld resterend",
+    "de": null,
+    "fr": null
+  },
+  "ui.this_file_loops_if_youtube_is_also_unreachable_test_it": {
+    "en": "This file loops if YouTube is also unreachable. Test it before an event.",
+    "nl": "Dit bestand wordt herhaald als ook YouTube onbereikbaar is. Test dit vóór een event.",
+    "de": null,
+    "fr": null
+  },
+  "ui.connected_2": {
+    "en": " Connected",
+    "nl": " Verbonden",
+    "de": " Verbunden",
+    "fr": " Connecté"
+  },
+  "ui.disconnected": {
+    "en": " Disconnected",
+    "nl": " Niet verbonden",
+    "de": " Getrennt",
+    "fr": " Déconnecté"
+  },
+  "ui.standby": {
+    "en": " Standby",
+    "nl": " Stand-by",
+    "de": " Bereitschaft",
+    "fr": " En veille"
+  }
+}
