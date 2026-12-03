@@ -1,0 +1,24 @@
+{
+  "8.21.3": {
+    "+[YTIFormattedString formattedStringWithString:]": "@24@0:8@16",
+    "-[YTIFormattedString stringWithFormattingRemoved]": "@16@0:8",
+    "-[YTMWatchViewController setVideoTitle:videoArtist:]": "v32@0:8@16@24",
+    "-[YTMMiniPlayerView layoutSubviews]": "v16@0:8",
+    "-[YTMWatchViewController setupNowPlayingViewController]": "v16@0:8",
+    "-[YTMWatchViewController setupMiniPlayerViewController]": "v16@0:8",
+    "-[YTPlayerViewController currentVideoMediaTime]": "d16@0:8",
+    "-[YTPlayerViewController volume]": "f16@0:8",
+    "-[YTPlayerViewController setVolume:]": "v20@0:8f16"
+  },
+  "9.43.2": {
+    "+[YTIFormattedString formattedStringWithString:]": "@24@0:8@16",
+    "-[YTIFormattedString stringWithFormattingRemoved]": "@16@0:8",
+    "-[YTMWatchViewController setVideoTitle:videoArtist:]": "v32@0:8@16@24",
+    "-[YTMMiniPlayerView layoutSubviews]": "v16@0:8",
+    "-[YTMWatchViewController setupNowPlayingViewController]": "v16@0:8",
+    "-[YTMWatchViewController setupMiniPlayerViewController]": "v16@0:8",
+    "-[YTPlayerViewController currentVideoMediaTime]": "d16@0:8",
+    "-[YTPlayerViewController volume]": "f16@0:8",
+    "-[YTPlayerViewController setVolume:]": "v20@0:8f16"
+  }
+}
